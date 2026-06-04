@@ -1,0 +1,23 @@
+# Proceso de instalación
+-- Instalar NodeJs (https://nodejs.org/es/)
+
+-- Validar la version de NodeJs
+$ node --version
+
+-- Instalar las dependencias del proyecto, accediendo al proyecto
+$ npm install
+
+npm install node-sass
+npm install node-sass --save
+npm install -D node-sass nodemon
+
+-- Correr el proyecto
+$ npm run dev
+
+-- Acceder al servidor local
+http://localhost:3000/
+
+
+# Documentación de lite-server (https://github.com/johnpapa/lite-server)
+
+

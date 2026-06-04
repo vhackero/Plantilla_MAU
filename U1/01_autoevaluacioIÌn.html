@@ -1,0 +1,70 @@
+<head>
+	<link rel="stylesheet" href="assets/css/general.css">
+	<link rel="stylesheet" href="assets/vendors/animate/animate.css">
+	<script src="assets/vendors/jquery-3.3.1.min.js"></script>
+	<script src="assets/vendors/bootstrap-3.3.7-dist/js/bootstrap.min.js"></script>
+	<script src="assets/vendors/ace/js/ace-extra.min.js"></script>
+</head>
+
+
+<div id="contenido" class="efecto">
+	<div class="row">
+		<div class="col-md-12">
+			<h3>
+				<strong>
+					<label class="tituloPagina">
+						Autoevaluación
+					</label>
+				</strong>
+			</h3>
+		</div>
+	</div>
+
+	<div class="row">
+		<div class="col-md-12">
+			<p class="text-justify">
+				Ahora que has terminado la primera unidad del curso, tendrás la oportunidad de valorar tu conocimiento en los temas a través de un cuestionario.
+			</p>
+			<p class="text-justify">
+				Para ingresar al cuestionario da clic en el botón que se encuentra debajo de estas indicaciones.
+				<br>
+				NOTA. Cuentas con 2 intentos para resolverlo, y una vez que lo inicies deberás concluirlo.
+			</p>
+			<p>
+				¡Adelante!
+			</p>
+			<br>
+			<br>
+		</div>
+		<div>
+			<center>
+				<li data-toggle="modal" data-target="#modalEva1" class="ocultaronline">
+				<a>
+					<button type="submit" class="btn2 fourth"
+							data-msj-personalizado="Da clic para descargar">
+						<i class="fa fa-arrow-circle-right" style="color: white" aria-hidden="true" ></i>&nbsp;&nbsp;Iniciar cuestionario
+					</button>
+				</a>
+				</li>
+			</center>
+
+		</div>
+	</div>
+	<!-- Modal Calificaciones evaluacion 1 -->
+	<div id="modalEva1" class="modal fullscreen-modal fade " role="dialog">
+		<div class="modal-dialog ">
+			<div class="modal-content">
+				<div class="modal-body">
+					<!--object name="contenidoMoodle" width="100%" height="400px" type="text/html" data="http://34.218.128.156/moodle/message/index.php?cid=5"></object-->
+
+					<iframe name="mainFrame"  src="https://extension.unadmexico.mx/mod/quiz/view.php?id=18" id="frame" height="100%" width="100%" src="about:blank"
+							frameBorder="0" allowtransparency="true"></iframe>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-danger" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Modal -->
+</div>

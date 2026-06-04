@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- TODO Refused to display 'http://www.rae.es/' in a frame because it set 'X-Frame-Options' to 'sameorigin'. -->
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta charset="utf-8"/>
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Last-Modified" content="0">
+    <meta http-equiv="Cache-Control" content="no-cache, mustrevalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <title>Manejo del aula UnADM</title>
+    <meta name="description" content=""/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+    <!-- Vendors -->
+    <link rel="stylesheet" href="assets/vendors/bootstrap-3.3.7-dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="assets/vendors/ace/css/ace.min.css">
+    <link rel="stylesheet" href="assets/vendors/ace/css/ace.personalizado.css">
+    <!-- Fuentes -->
+    <link rel="stylesheet" href="assets/fonts/font-awesome-4.7.0/css/font-awesome.min.css"/>
+    <!-- Estilos Nav contraste-->
+    <link rel="stylesheet" href="icomoon/style.css">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <style>
+        .mySlides {display:none;}
+        .mySlides1 {display:none;}
+        .mySlides2 {display:none;}
+        .mySlides3 {display:none;}
+        .mySlides4 {display:none;}
+    </style>
+    <!-- Estilos generales -->
+    <link rel="stylesheet" href="assets/css/general.css">
+    <link rel="stylesheet" href="assets/vendors/animate/animate.css">
+    <link rel="stylesheet" href="assets/vendors/lightzoom/glassstyle.css">
+    <link rel="stylesheet" href="assets/css/slider.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-confirm/3.3.2/jquery-confirm.min.css">
+
+    <style>
+        .modal-footer-progress{
+            background-color:white;
+            text-align:center;
+            padding-bottom:10px;
+            padding-top:10px;
+        }
+        .fullscreen-modal .modal-dialog {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        .fullscreen-modal .modal-content {
+            height: 100%;
+            min-height: 50%;
+            border-radius: 0;
+
+            position:relative;
+        }
+
+        .fullscreen-modal .modal-footer {
+            border-radius: 0;
+            bottom:0px;
+            position:absolute;
+            width:100%;
+        }
+
+        .fullscreen-modal .modal-body {
+            padding: 0%;
+            height: 100%;
+        }
+        /* SLIDER*/
+        .w3-content, .w3-auto {
+            margin-left: auto;
+            margin-right: auto
+        }
+        .w3-content {
+            max-width: 980px
+        }
+        .w3-tooltip, .w3-display-container {
+            position: relative
+        }
+        .w3-display-container:hover .w3-display-hover {
+            display: block
+        }
+        .w3-display-container:hover span.w3-display-hover {
+            display: inline-block
+        }
+        .w3-btn, .w3-button {
+            border: none;
+            display: inline-block;
+            padding: 8px 16px;
+            vertical-align: middle;
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            background-color: inherit;
+            text-align: center;
+            cursor: pointer;
+            white-space: nowrap
+        }
+        .w3-btn, .w3-button {
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none
+        }
+        .w3-disabled, .w3-btn:disabled, .w3-button:disabled {
+            cursor: not-allowed;
+            opacity: 0.3
+        }
+        .w3-disabled, .w3-btn:disabled, .w3-button:disabled {
+            cursor: not-allowed;
+            opacity: 0.3
+        }
+        .w3-dropdown-hover:hover > .w3-button:first-child, .w3-dropdown-click:hover > .w3-button:first-child {
+            background-color: #ccc;
+            color: #000
+        }
+        w3-bar-block .w3-dropdown-hover .w3-button, .w3-bar-block .w3-dropdown-click .w3-button {
+            width: 100%;
+            text-align: left;
+            padding: 8px 16px
+        }
+        .w3-bar .w3-button {
+            white-space: normal
+        }
+        .w3-dropdown-hover.w3-mobile, .w3-dropdown-hover.w3-mobile .w3-btn, .w3-dropdown-hover.w3-mobile .w3-button, .w3-dropdown-click.w3-mobile, .w3-dropdown-click.w3-mobile .w3-btn, .w3-dropdown-click.w3-mobile .w3-button {
+            width: 100%
+        }
+        .w3-button:hover {
+            color: #000 !important;
+        background-color: #ccc !important
+
+        }
+        .tablaaryc table{
+            table-layout: fixed !important;
+
+        }
+
+        .tablaaryc th .izquierda {
+            text-align: left !important;
+        }
+
+        .tablaaryc li .izquierda {
+            text-align: left !important;
+        }
+
+        .tablaaryc th .derecha {
+            text-align: right !important;
+        }
+
+        .tablaaryc li .derecha {
+            text-align: right !important;
+        }
+
+        .tablaaryc th, .tablaaryc td {
+            width: 50px !important;
+            height: 50px !important;
+            overflow: hidden !important;
+        }
+
+        <style>
+             /* Estilos básicos para el acordeón */
+         .acordeon {
+             display: flex;
+             flex-direction: column;
+             width: 300px;
+         }
+
+        .item {
+            background-color: #f1f1f1;
+            margin: 4px;
+            padding: 8px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            text-align: left;
+            border-radius: 15px;
+        }
+
+        .item:hover {
+            background-color: #ddd;
+        }
+
+        .contenido {
+            display: none;
+            padding: 8px;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+    </style>
+    
+    <style>
+        /* Estilos básicos para las tarjetas */
+        .tarjeta {
+            width: 100%;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 10px;
+        }
+
+        .imagen-tarjeta {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .contenido-tarjeta {
+            padding: 10px;
+        }
+
+        /* Estilos adicionales según sea necesario */
+         /*        04-12-2024 LFAS Modificaición para descargar constancia
+        */
+        .constancia-requisitos{
+            margin-left: 4rem;
+        }
+        .modal-body{
+            background: #f5f6f8;
+        }
+        #frameprogress {
+            max-width: 93.3%;
+            margin-left: 49px;
+            margin-bottom: 2.5rem;
+        }
+        @media screen and (max-width:950px) {
+            #frameprogress {
+            max-width: 78.3%;
+            }
+        }
+        #modalCalif{
+            background: #f5f6f8;
+        }
+        /*
+        04-12-2024 FIN LFAS Modificaición para descargar constancia
+        */
+        div#page-content {
+            padding: 50px !important;
+        }
+        #page-content {
+            padding: 50px !important;
+        }
+        #page {
+            padding: 50px !important;
+        }
+        div#page {
+            padding: 50px !important;
+        }
+    </style>
+</head>
+<body class="no-skin">
+<header>
+
+    <!-- Modal -->
+    <div class="modal fade" id="modaldiccionario" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true"  data-backdrop="static" data-keyboard="false">
+        <div style="width: 80%" class="modal-dialog" role="document">
+            <div class="modal-content transparent">
+                <div class="modal-body">
+                    <iframe name="mainFrame"  src="https://aulavirtual.unadmexico.mx/my/index.php#id_palabra" id="diccionario-colmex" height="450px" width="100%" frameBorder="0" allowtransparency="true" ></iframe>
+                </div>
+                <div class="modal-footer">
+                    <center>
+                        <button  type="button" class="btn btn-primary" data-dismiss="modal" onclick="limpiaModal()">Aceptar</button>
+                    </center>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Progreso -->
+    <div id="modalCalif" class="modal fullscreen-modal fade" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #F5F6F8; border: none;">
+                <div class="modal-body" style="padding: 10px 0;">
+
+                    <div style="margin-top: 10px; margin-bottom: 20px;">
+                        <div style="border-radius: 15px; background-color: white; margin-left: 49px; margin-right: 49px; padding: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                            <iframe name="mainFrame" src="https://aulavirtual.unadmexico.mx/grade/report/user/index.php?id=1849"
+                                    id="frameactividades" height="350px" width="100%" frameBorder="0"
+                                    style="border-radius: 10px;" onload="ocultaElementosProgress()"></iframe>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <div style="border-radius: 15px; background-color: white; margin-left: 49px; margin-right: 49px; padding: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                            <iframe name="mainFrame" src="https://aulavirtual.unadmexico.mx/mod/feedback/view.php?id=102765"
+                                    id="frameprogress" height="180px" width="100%" frameBorder="0"
+                                    style="border-radius: 10px;" onload="manejarCargaProgresoSeguro()"></iframe>
+                        </div>
+                    </div>
+
+                    <div id="constancia-text" style="margin-bottom: 30px;">
+                        <div style="border-radius: 15px; background-color: white; margin-left: 49px; margin-right: 49px; padding: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                            <h2 style="color: black; margin-top: 0; margin-bottom: 15px; font-size: 24px;">Constancia</h2>
+                            <div id="text-constancia" style="margin-bottom: 20px;">
+                                <p>Estimada/o participante.</p>
+                                <p>Para obtener tu constancia de participación, es necesario cumplir con los siguientes requisitos:</p>
+                                <div class="constancia-requisitos" style="padding-left: 20px;">
+                                    <li>Aprobar las <b>autoevaluaciones</b> con una calificación mínima de <b>70%</b>.</li>
+                                    <li>Aprobar el taller “La usabilidad de nuestra Aula virtual” con calificación mínima de <b>70%</b>.</li>
+                                    <li>Obtener un porcentaje <b>total en la barra de avance de 100%</b>.</li>
+                                </div>
+                                <br>
+                                <p>Asegúrate de cumplir con estos criterios para poder recibir tu constancia.</p>
+                            </div>
+                            <a id="constancia" href="#" class="btn btn-secondary btn-lg" style="color:white !important; width:150px;">Descargar</a>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer-progress" style="text-align: center; padding-bottom: 20px;">
+                        <button type="button" class="btn btn-danger" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <!-- Modal foro -->
+    <div id="modalForo" class="modal fullscreen-modal fade " role="dialog">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!--object name="contenidoMoodle" width="100%" height="400px" type="text/html" data="http://34.218.128.156/moodle/message/index.php?cid=5"></object-->
+
+                    <iframe name="mainFrame"  src="https://aulavirtual.unadmexico.mx/mod/forum/view.php?id=102747" id="frame" height="100%" width="100%" src="about:blank"
+                            frameBorder="0" allowtransparency="true" onload="ocultaElemento()">
+                    </iframe>
+                    
+                                                
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <!-- Modal mensajes -->
+    <div id="modalMnsg" class="modal fullscreen-modal fade " role="dialog">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-body" style="padding-bottom: 4.5rem;">
+                    <!--object name="contenidoMoodle" width="100%" height="400px" type="text/html" data="http://34.218.128.156/moodle/message/index.php?cid=5"></object-->
+
+                    <iframe name="mainFrame"  src="https://aulavirtual.unadmexico.mx/mod/chat/gui_ajax/index.php?id=90" id="frame" height="100%" width="100%" src="about:blank"
+                            frameBorder="0" allowtransparency="true"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <!-- Modal Participantes -->
+    <div id="modalParticipantes" class="modal fullscreen-modal fade " role="dialog">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!--object name="contenidoMoodle" width="100%" height="400px" type="text/html" data="http://34.218.128.156/moodle/message/index.php?cid=5"></object-->
+                    <iframe name="mainFrame"  src="https://aulavirtual.unadmexico.mx/user/index.php?id=1849" id="frame" height="100%" width="100%" src="about:blank"
+                            frameBorder="0" allowtransparency="true" onload="ocultaElemento();"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <!-- Modal -->
+    <div id="modalMensajes" class="modal fullscreen-modal fade " role="dialog">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!--object name="contenidoMoodle" width="100%" height="400px" type="text/html" data="http://34.218.128.156/moodle/message/index.php?cid=5"></object-->
+
+                    <iframe name="mainFrame"  src="https://aulavirtual.unadmexico.mx/user/index.php?id=1849" id="frame" height="100%" width="100%" src="about:blank"
+                            frameBorder="0" allowtransparency="true" onload="ocultaElemento()"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <!-- Modal -->
+    <div id="modalEvaluaciones" class="modal fullscreen-modal fade " role="dialog">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!--object name="contenidoMoodle" width="100%" height="400px" type="text/html" data="http://34.218.128.156/moodle/message/index.php?cid=5"></object-->
+
+                    <iframe name="mainFrame" id="frameEvaluaciones" height="100%" width="100%" src="about:blank"
+                            frameBorder="0" allowtransparency="true" style="padding: 50px 50px 100px 50px !important"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" id="BtnmodalEvaluaciones" data-next="0" data-prev="0"  data-dir="" data-dismiss="modal" onClick="cleanModal();">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <!-- <div id="modalDiccionario" class="modal fullscreen-modal fade " role="dialog">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <object name="contenidoMoodle" width="100%" height="400px" type="text/html"
+                            data="http://www.rae.es/"></object>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Modal -->
+    <div id="navbar" class="navbar navbar-default hidden-xs navbar-fixed-top">
+        <div class="navbar-container" id="navbar-container">
+            <button type="button" style="display:none" class="navbar-toggle menu-toggler pull-left" id="menu-toggler"
+                    data-target="#sidebar">
+                <span class="sr-only">Toggle sidebar</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <img src="assets/img/interfaz/portadacurso.png" class="metafora">
+            <div class="navbar-header pull-left">
+                <a href="#" class="navbar-brand">
+                    <small>
+                    </small>
+                </a>
+            </div>
+<!--            Menú PC-->
+            <div class="navbar-buttons navbar-header pull-right" role="navigation">
+                <ul class="nav ace-nav">
+                    <!-- Funcionalidad de Accesibilidad para contraste y zoom-->
+                    <!--<li id="alto"><a2 onclick="cambiarArchivoCss('assets/css/accesibilidad.css');"><i class="glyphicon glyphicon-tint" title="Contraste normal"></i></a2></li>
+                    <li id="bajo"><a2 onclick="cambiarArchivoCss('assets/css/altocontraste.css');"><i class="glyphicon glyphicon-tint" title="Alto contraste"></i></a2></li>
+                    <li><a2 onclick="zoomIn();"><i class="glyphicon glyphicon-zoom-in" title="Aumenta el tamaño del texto"></i></a2></li>
+                    <li id="restaurar"><a2 onclick="zoomOut();"><i class="glyphicon glyphicon-zoom-out" title="Disminuye el tamaño del texto"></i></a2></li>-->
+
+                    <li data-toggle="modal" data-target="#modalCalif" class="ocultaronline">
+                        <img src="assets/img/interfaz/opciones/01_carpeta.svg" alt="Mis avances" data-toggle="tooltip"
+                             onclick="ocultaElemento()"
+                             data-placement="left" title="Mis avances" class="ico-tool">
+                    </li>
+                    <li data-toggle="modal" data-target="#modalMnsg" class="ocultaronline">
+                        <img src="assets/img/interfaz/opciones/02_mensajero.svg" alt="Mensajero"
+                             onclick="ocultaElemento()" data-toggle="tooltip" data-placement="left"
+                             title="Mensajero" class="ico-tool">
+                    </li>
+                    <li data-toggle="modal" data-target="#modalForo" class="ocultaronline">
+                        <img src="assets/img/interfaz/opciones/03_foro.svg" alt="Foro" onclick="ocultaElemento()"
+                             data-toggle="tooltip" data-placement="left" title="Foro" class="ico-tool">
+                    </li>
+                    <li data-toggle="modal" data-target="#modalParticipantes" class="ocultaronline">
+                        <img src="assets/img/interfaz/opciones/04_participantes.svg" alt="Participantes" onclick="ocultaElemento()"
+                             data-toggle="tooltip" data-placement="left" title="Participantes" class="ico-tool">
+                    </li>
+                   <!--<li data-toggle="modal">
+                        <a href="assets/MAU_GD.pdf" download="MAU_GD.pdf">
+                            <img src="assets/img/interfaz/opciones/05_vimprimir.svg"  title="Versión imprimible" class="ico-tool">
+                        </a>
+
+                    </li>-->
+                    <li data-toggle="modal" data-target="#modaldiccionario" class="ocultaronline">
+                        <img src="assets/img/interfaz/opciones/diccionario.svg" alt="Diccionario"
+                             onclick="ocultaElemento()" data-toggle="tooltip" data-placement="left"
+                             title="Diccionario" class="ico-tool">
+                    </li>
+                    <li>
+                        <a href="https://aulavirtual.unadmexico.mx/login/index.php" onclick="if(typeof Curso_salir === 'function') { Curso_salir(top); } else { }">
+                            <img src="assets/img/interfaz/opciones/06_salir.svg" alt="Salir" onclick="if(typeof Curso_salir === 'function') { Curso_salir(top); } else { }" data-toggle="tooltip" data-placement="left" title="Salir" class="ico-tool">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="navbar" class="navbar navbar-default visible-xs navbar-fixed-top">
+        <div class="navbar-container" id="navbar-container">
+            <div class="navbar-header">
+                <center>
+                    <a href="#" class="navbar-brand">
+                        <small>
+                            <img src="assets/img/interfaz/portadacurso.png" class="metafora-xs">
+                        </small>
+                    </a>
+                </center>
+            </div>
+
+            <button type="button" class="navbar-toggle menu-toggler pull-left" id="menu-toggler" data-target="#sidebar">
+                <span class="sr-only">Toggle sidebar</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+        </div>
+    </div>
+
+
+</header>
+<div class="main-container" id="main-container">
+
+    <div id="sidebar" class="sidebar responsive">
+        <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse1"  style="background-color: #7486ae; padding: 4px; border: none;">
+            <img src="assets/img/interfaz/opciones/logoUnADM.png" class="imgunadm">
+    </div>
+        <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse">
+            <i class="ace-icon fa fa-angle-double-left" data-icon1="ace-icon fa fa-angle-double-left"
+               data-icon2="ace-icon fa fa-angle-double-right"></i>
+        </div>
+        <ul class="nav nav-list titulo-separador">
+            <li class="titulo-navbar"><a href="#" onclick="return false;"><span class="menu-text">Curso</span></a></li>
+        </ul>
+        <ul id="contenedorMenu" class="nav nav-list">
+        </ul>
+        <ul class="nav nav-list titulo-separador">
+            <li class="titulo-navbar"><a href="#" onclick="return false;"><span class="menu-text">Opciones</span></a>
+            </li>
+        </ul>
+<!--        Menu movil-->
+        <ul class="nav nav-list titulo-separador">
+            <!-- Funcionalidad de Accesibilidad para contraste y zoom-->
+            <!--<li id="alto"><a onclick="cambiarArchivoCss('assets/css/accesibilidad.css');"><i class="glyphicon glyphicon-tint" title="Contraste normal"></i></a></li>
+            <li id="bajo"><a onclick="cambiarArchivoCss('assets/css/altocontraste.css');"><i class="glyphicon glyphicon-tint" title="Alto contraste"></i></a></li>
+            <li><a onclick="zoomIn();"><i class="glyphicon glyphicon-zoom-in" title="Aumenta el tamaño del texto"></i></a></li>
+            <li id="restaurar"><a onclick="zoomOut();"><i class="glyphicon glyphicon-zoom-out" title="Disminuye el tamaño del texto"></i></a></li>-->
+
+            <li data-toggle="modal" data-target="#modalCalif" class="ocultaronline">
+                <a href="#" alt="Mis avances" data-toggle="tooltip"
+                   onclick="ocultaElemento()"
+                     data-placement="left" title="Mis avances">
+                    <i class="menu-icon fa fa-folder"></i>
+                    <span class="menu-text">Mis avances</span>
+                </a>
+            </li>
+            <li data-toggle="modal" data-target="#modalMnsg" class="ocultaronline">
+                <a href="#" alt="Mensajero"
+                   onclick="ocultaElemento()" data-toggle="tooltip" data-placement="left"
+                     title="Mensajero">
+                    <i class="menu-icon fa fa-envelope"></i>
+                    <span class="menu-text">Mensajero</span>
+                </a>
+            </li>
+            <li data-toggle="modal" data-target="#modalForo" class="ocultaronline">
+                <a href="#" alt="Foro" onclick="ocultaElemento()"
+                     data-toggle="tooltip" data-placement="left" title="Foro">
+                    <i class="menu-icon fa fa-comment"></i>
+                    <span class="menu-text">Foro</span>
+                </a>
+            </li>
+            <li data-toggle="modal" data-target="#modalParticipantes" class="ocultaronline">
+                <a href="#" alt="Participantes" onclick="ocultaElemento()"
+                     data-toggle="tooltip" data-placement="left" title="Participantes">
+                    <i class="menu-icon fa fa-users"></i>
+                    <span class="menu-text">Participantes</span>
+                </a>
+            </li>
+            <li data-toggle="modal">
+                <a href="assets/guia.pdf" download="guia.pdf">
+                    <i class="menu-icon fa fa-print"></i>
+                    <span class="menu-text">Guía</span>
+                </a>
+
+            </li>
+        
+            <li data-toggle="modal" data-target="#modaldiccionario" class="ocultaronline">
+                <a href="#" alt="diccionario"
+                   onclick="ocultaElemento()" data-toggle="tooltip" data-placement="left"
+                     title="Diccionario">
+                    <i class="menu-icon fa fa-book"></i>
+                    <span class="menu-text">Diccionario</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://aulavirtual.unadmexico.mx/login/index.php"alt="Salir" onclick="if(typeof Curso_salir === 'function') { Curso_salir(top); } else { } if(typeof Curso_salir === 'function') { Curso_salir(top); } else { }"
+                   data-toggle="tooltip" data-placement="left" title="Salir">
+                    <i class="menu-icon fa fa-sign-out"></i>
+                    <span class="menu-text">Salir</span>
+                </a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+        <div class="main-content-inner">
+            <div class="breadcrumbs" id="breadcrumbs">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-6 col-md-8">
+                        <ul class="breadcrumb">
+                            <li>
+                                <i class="ace-icon fa fa-home home-icon"></i>
+                                <a href="#" id="primerTituloBread"></a>
+                            </li>
+                            <li>
+                                <a href="#" id="segundoTituloBread"></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-xs-12 col-md-4 col-sm-6 text-right small">
+                        <b><span id="nombreUsuario">Iniciando...</span></b><!--<span id="estaEnrolado">Verificando...</span> | <span id="estaEnrolado2">Verificando...</span>-->
+                        <span class="icon-bar"><i class="fa fa-user" aria-hidden="true"></i></span>&nbsp;&nbsp;
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenido dinamico del curso -->
+            <section id="contenido" class="contenido-principal">
+
+            </section>
+
+            <!-- Modal -->
+            <div class="modal fade" id="myModal" role="dialog">
+                <div class="modal-dialog modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">×</button>
+                            <h4 class="modal-title" id="titulo-modal"></h4>
+                        </div>
+                        <div class="modal-body">
+
+                        </div>
+                        <div class="modal-footer">
+                            <div class="alert alert-success" role="alert">
+                                <p id="U_T_A_MSJ"></p>
+                                <!--p>La actividad se cerrará en:
+                                  <span id="cuentaRegresiva"></span>
+                                </p-->
+                                <button type="button" class="btn btn-danger" data-dismiss="modal">Cerrar</button>
+                            </div>
+                            <div class="alert alert-danger" role="alert">¡Hay respuestas incorrectas en la actividad!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="modalImpResp" role="dialog">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">×</button>
+                            <h4 class="modal-title">Importar respuestas</h4>
+                        </div>
+                        <div class="modal-body flex flex-centrar-xy">
+                            <div class="fileUpload btn btn-primary">
+                                <span>Seleccionar archivo</span>
+                                <input type="file" class="upload" id="seleccionarArchivo"/>
+                            </div>
+                            <span id="nombreArchivoAjuntar"></span>
+                            <button class="btn btn-primary agregar-margin" id="importarRespuestas">Importar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-content">
+                <a id="btnAnterior" href="" class="anterior btnNavegacion">
+                    <div class="navegacion_anterior text-center">
+
+                        <i class="fa fa-chevron-left" aria-hidden="true"></i>&nbsp;&nbsp;
+                        <span id="txtAnterior">
+                </span>
+
+
+                    </div>
+                </a>
+                <a id="btnSiguiente" href="" class="siguiente btnNavegacion">
+                    <div class="navegacion_siguiente text-center">
+
+                        <span id="txtSiguiente" style="color: white"></span>&nbsp;&nbsp;
+                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+
+                    </div>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <a href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-inverse flex flexCentrarH flexCentrarV">
+        <i class="fa fa-arrow-up"></i>
+    </a>
+</div>
+<!-- INTEGRAR CDN-->
+<script type='text/javascript' src="assets/vendors/jquery-3.3.1.min.js"></script>
+<script src="https://aulavirtual.unadmexico.mx/mod/hvp/library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+<!-- script para Mapa-->
+<!--<script src="assets/vendors/mapa/js/jquery.maphighlight.min.js"></script>
+<script src="assets/vendors/mapa/js/imageMapResizer.min.js"></script>-->
+
+<!-- scripts para sopa de letras -->
+<!--<script type="text/javascript" src="assets/vendors/sopa/js/wordfind.js"></script>
+<script type="text/javascript" src="assets/vendors/sopa/js/wordfindgame.js"></script>-->
+<!-- scripts para sopa de letras -->
+
+<!-- scripts para arrastrar y colocar -->
+<script src="assets/vendors/aryc/js/jquery-ui.min.js" charset="utf-8"></script>
+<script src="assets/vendors/aryc/js/jquery.ui.touch-punch.min.js" charset="utf-8"></script>
+
+<!-- INTEGRAR CDN-->
+<script type='text/javascript' src="assets/vendors/bootstrap-3.3.7-dist/js/bootstrap.min.js"></script>
+<script type='text/javascript' src="assets/vendors/ace/js/ace-extra.min.js"></script>
+<script type='text/javascript' src="assets/vendors/cryptojs/aes.js"></script>
+<script type='text/javascript' src="assets/vendors/cryptojs/aes-json-format.js"></script>
+<script type='text/javascript' src="assets/vendors/lightzoom/lightzoom.js"></script>
+<!-- scripts para sopa de letras -->
+<!--<script type="text/javascript" src="assets/vendors/sopa/js/tag-it.js"></script>-->
+
+<script type="text/javascript">
+    window.jQuery || document.write("<script type='text/javascript' src='assets/vendors/bootstrap-3.3.7-dist/js/bootstrap.min.js'>" + "<" + "/script>");
+</script>
+
+<!-- VALIDAR SI SE ESTA USANDO -->
+<script type='text/javascript' src="assets/vendors/ace/js/ace-elements.min.js"></script>
+<script type='text/javascript' src="assets/vendors/ace/js/ace.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-confirm/3.3.2/jquery-confirm.min.js"></script>
+<script src="assets/vendors/zoom-master/jquery.zoom.js"></script>
+
+<!-- funcionalidad para presentar los componentes del moodle-->
+<script type="text/javascript">
+    function zoom_img(){
+        $('#imagenX').wrap('<span style="display:inline-block !important;"></span>')
+            .css('display', 'inline')
+            .parent()
+            .zoom();
+    }
+    function zoom_img1(){
+        $('#imagenX1').wrap('<span style="display:inline-block !important;"></span>')
+            .css('display', 'inline')
+            .parent()
+            .zoom();
+    }
+    function zoom_img2(){
+        $('#imagenX2').wrap('<span style="display:inline-block !important;"></span>')
+            .css('display', 'inline')
+            .parent()
+            .zoom();
+    }
+
+    query = window.location.search.substring(1);
+    q = query.split("&");
+    vars = [];
+    for (i = 0; i < q.length; i++) {
+        x = q[i].split("=");
+        k = x[0];
+        v = x[1];
+        vars[k] = v;
+    }
+    if (vars['inicio']) {
+        //alert(vars['inicio']);
+    }
+
+    // De aquí hacia abajo se declaraba otro javascript
+    function MM_openBrWindow(theURL, winName, features) { //v2.0
+        window.open(theURL, winName, features);
+    }
+
+    $(".cargarArchivo").hide();
+
+    $("#importarRespuestas").click(function () {
+        $(".importarRespuestas").toggle("slow", function () {
+        });
+    });
+
+    // Fin javascript
+
+    // Inicia javascript
+
+    // @vhackero jorge.polo.contreras@gmail.com
+    // Mayo de 2019
+    $(document).ready(function () {
+
+        jQuery.loadScript = function (url, callback) {
+            jQuery.ajax({
+                url: url,
+                dataType: 'script',
+                success: callback,
+                async: true
+            });
+        };
+
+        var enLocal = false;
+        var mainCargado = false;
+
+        $('script[src], link[href]').each(function (i, e) {
+            var item = ((e.nodeName == "LINK") ? $(this).attr('href') : $(this).attr('src'))
+            var searchParams = new URLSearchParams(item.split("/").pop());
+            var miItem = item.split("/").pop();
+            if (miItem.indexOf("javascript.php") == -1) {
+                if (!(searchParams.has("imprimir") === true && searchParams.has("idc") === true && searchParams.has("idm") === true)) {
+                    if (!(window.location.href.indexOf("mod_inea") != -1)) {
+                        enLocal = true;
+                    } else enLocal = false;
+                } else enLocal = false;
+            } else enLocal = false;
+
+            if (miItem.indexOf("main.js") != -1) {
+                console.log('main.js cargado previamente');
+                var mainCargado = true;
+            }
+		
+        });
+
+        if (enLocal === true && mainCargado === false) {
+            $.loadScript('assets/js/main.js', function () {
+                // console.log('se cargó el archivo main.js');
+            });
+        }
+
+        let touchEvent = 'ontouchstart' in window ? 'touchstart' : 'click';
+        // console.log('Aquí: '+touchEvent)
+        $.preloadImages = function() {
+            for (var i = 0; i < arguments.length; i++) {
+                $("<img />").attr("src", arguments[i]);
+            }
+        };
+
+        $.preloadImages("assets/img/zoom_out.png","assets/img/zoom_out.png", "assets/img/zoom_out.png","assets/img/zoom_out.png");
+
+        var count_1 = 0;
+        var count_2 = 0;
+        var count_3 = 0;
+
+        $("body").on(touchEvent, "#e_1", function (e) {
+            console.log('Aquí 2: '+e)
+            if (count_1 == 0) {
+                console.log($('.imgs_ > img').length);
+                $('.imgs_ > img').fadeOut();
+                $('.img_2').fadeIn(600);
+                count_1++;
+                count_2 = 0;
+                count_3 = 0;
+
+            } else {
+                $('.imgs_ > img').fadeOut();
+                $('.img_1').fadeIn(600);
+                count_1--;
+            }
+        });
+
+        $('#e_2').on('touchEvent', function () {
+
+            if (count_2 == 0) {
+                $('.imgs_ > img').fadeOut();
+                $('.img_3').fadeIn(600);
+                count_2++;
+                count_1 = 0;
+                count_3 = 0;
+            } else {
+                $('.imgs_ > img').fadeOut();
+                $('.img_1').fadeIn(600);
+                count_2--;
+            }
+        });
+
+        $('#e_3').on('touchEvent', function () {
+            if (count_3 == 0) {
+                $('.imgs_ > img').fadeOut();
+                $('.img_4').fadeIn(600);
+                count_3++;
+                count_2 = 0;
+                count_1 = 0;
+            } else {
+                $('.imgs_ > img').fadeOut();
+                $('.img_1').fadeIn(600);
+                count_3--;
+            }
+        });
+
+    });
+
+    // Para los slider
+    function plusDivs(n, estilo) {
+        showDivs(slideIndex += n, estilo);
+    }
+
+    function showDivs(n, estilo) {
+        var i;
+        var x = document.getElementsByClassName(estilo);
+        if (n > x.length) {slideIndex = 1}
+        if (n < 1) {slideIndex = x.length}
+        for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+        }
+        if(x[slideIndex-1] != undefined){
+            x[slideIndex-1].style.display = "block";
+        }
+    }
+    // Para marcar palabras
+    function apuntar(dir) {
+        switch (dir) {
+            case "lavar":
+                document.getElementById("lavar").style.backgroundColor = "yellow"
+                break;
+            case "lavo":
+                document.getElementById("lavo").style.backgroundColor = "yellow"
+                break;
+            case "barrer":
+                document.getElementById("barrer").style.backgroundColor = "yellow"
+                break;
+            case "barro":
+                document.getElementById("barro").style.backgroundColor = "yellow"
+                break;
+            case "acaban":
+                document.getElementById("acaban").style.backgroundColor = "yellow"
+                break;
+        }
+    }
+
+    // Para imprimir contenido del Textarea
+    function printTextArea(id_ejercicio) {
+
+        childWindow = window.open('','childWindow','location=yes, menubar=yes, toolbar=yes');
+        childWindow.document.open();
+        childWindow.document.write('<html><head></head><body>');
+        childWindow.document.write(document.getElementById(id_ejercicio).value.replace(/\n/gi,'<br>'));
+        childWindow.document.write('</body></html>');
+        childWindow.print();
+        childWindow.document.close();
+        childWindow.close();
+    }
+
+$('.modalForo').on('load', function(){
+   console.log("Entró a la plantilla HTML");
+});
+     function ocultaElementos() {
+
+		console.log("Entró a la plantilla HTML");
+
+		var cabecera = document.getElementById ('header');
+		cabecera.innerHTML = "<div></div>";
+
+		var logo = document.getElementsByClassName('branding');
+		logo[0].innerHTML = "<div style = display:none></div>";
+
+		var logo2 = document.getElementsByClassName('page-context-header');
+		logo2[0].innerHTML = "<div style = display:none></div>";
+
+		var logo3 = document.getElementsByClassName('d-flex flex-wrap');
+		logo3[0].innerHTML = "<div style = display:none></div>";
+
+		var footer = document.getElementsByClassName('page-footer');
+		footer[0].innerHTML = "<div style = display:none></div>";
+
+		var imagencur = document.getElementsByClassName('page-header-wrapper has-course-header-image');
+		imagencur[0].innerHTML = "<div style = display:none></div>";
+
+
+		//var  vacio= document.getElementsByClassName('page-wrapper');
+		//vacio[0].innerHTML = "<div style = display:none></div>";
+
+	}
+</script>
+<script>
+    function ocultaElemento() {
+        // Seleccionamos todos los iframes
+        var myframes = document.querySelectorAll("iframe");
+
+        // Lista de lo que queremos borrar
+        var selectors = [".navbar", ".header-main", ".notifications", ".drawer-toggler", "#page-header", "#page-footer", ".page-header-wrapper", ".page-header"];
+
+        myframes.forEach(function(frame) {
+            try {
+                // Verificamos que tengamos acceso al contenido del frame
+                var frameDoc = frame.contentDocument || frame.contentWindow.document;
+
+                if (frameDoc) {
+                    selectors.forEach(function(selector) {
+                        var elemento = frameDoc.querySelector(selector);
+                        if (elemento) {
+                            elemento.remove(); // Borra el elemento
+                        }
+                    });
+                }
+            } catch (e) {
+                console.warn("No se pudo acceder a un iframe debido a políticas de seguridad (CORS).");
+            }
+        });
+    }
+    function handler(e) {
+        e.stopPropagation();
+        e.preventDefault();
+    }
+
+
+    function manejarCargaProgresoSeguro() {
+        var iframe = document.getElementById('frameprogress');
+        if (!iframe) return;
+
+        try {
+            var doc = iframe.contentDocument || iframe.contentWindow.document;
+
+            // 1. Eliminar el botón de "Contestar preguntas" y su contenedor gris
+            var contenedorBoton = doc.querySelector('.feedback_description');
+            if (contenedorBoton) contenedorBoton.remove();
+
+            // También buscamos por la clase del botón por si acaso
+            var btnMoodle = doc.querySelector('.btn-primary');
+            if (btnMoodle && btnMoodle.textContent.includes('Contestar')) {
+                btnMoodle.closest('.row').remove();
+            }
+
+            // 2. Localizar y mover la barra de progreso
+            var bloqueProgreso = doc.querySelector('.block_completion_progress');
+            if (bloqueProgreso) {
+                doc.body.prepend(bloqueProgreso);
+
+                // Estilos dentro del iframe para que combine con tu diseño
+                bloqueProgreso.style.cssText = `
+                width: 100% !important;
+                margin: 0 !important;
+                border: none !important;
+                box-shadow: none !important;
+                background: transparent !important;
+            `;
+
+                // 3. Extraer porcentaje
+                var elPorcentaje = bloqueProgreso.querySelector(".progressPercentage");
+                if (elPorcentaje) {
+                    var numero = parseInt(elPorcentaje.textContent.replace(/[^0-9]+/g, ""));
+                    if (numero === 100) {
+                        var btn = document.getElementById("constancia");
+                        btn.classList.replace('btn-secondary', 'btn-success');
+                        btn.href = "https://aulavirtual.unadmexico.mx/mod/customcert/view.php?id=102768&downloadown=1";
+                    }
+                }
+            }
+
+            // Ocultar scrolls innecesarios dentro del iframe
+            doc.body.style.overflow = "hidden";
+
+        } catch (e) {
+            console.warn("Error de acceso al iframe:", e);
+        }
+    }
+    function liberarBotonDescarga() {
+        var btn = document.getElementById("constancia");
+        if (btn) {
+            btn.classList.replace('btn-secondary', 'btn-success');
+            btn.href = "https://aulavirtual.unadmexico.mx/mod/customcert/view.php?id=102768&downloadown=1";
+            document.getElementById("text-constancia").innerHTML = "<b>Requisitos cumplidos.</b> Ya puede descargar su constancia.";
+        }
+    }
+
+
+    function ocultaElementosProgress(){
+        var myframes = document.querySelectorAll("#frameactividades");
+        tam = myframes.length;
+        myframes[0].contentDocument.addEventListener("click", handler, true);
+        // document.getElementById("frameactividades").style.pointerEvents = "none"
+        var ids = [".navbar",".drawer-toggler",".secondary-navigation",".d-print-none",".flex-wrap","#page-header","#page-footer","#header",".page-header-wrapper",".secondarynavigation",".tertiary-navigation",".card-body>div>h2"];
+        for(var i=0; i<=tam; i++){
+            var contentframe = myframes[i]
+            if(contentframe != undefined){
+                var contentframe = myframes[i].contentWindow.document;
+                for(var j=0; j<=ids.length-1; j++){
+                    var isdefinido=contentframe.querySelector(ids[j])
+                    if(isdefinido != null ){
+
+                        //isdefinido.style.display = "none";
+                        contentframe.querySelector(ids[j]).remove();
+                    }
+                }
+            }
+        }
+    }
+    function ocultaElementoProgress() {
+        var myframes = document.querySelectorAll("#frameprogress");
+        var tam = myframes.length;
+
+        // Lista de elementos a eliminar (limpieza de interfaz)
+        var idsAEliminar = [
+            "header", ".page-header-wrapper", ".drawer-primary", ".drawer-toggles",
+            ".secondarynavigation", ".card-body>.row", ".filter-group",
+            ".userlist", "footer", ".overviewButton", ".drawerheader"
+        ];
+
+        for (var i = 0; i < tam; i++) {
+            var frame = myframes[i];
+
+            if (frame && frame.contentWindow && frame.contentWindow.document) {
+                var contentframe = frame.contentWindow.document;
+
+                // 1. Renombrar el título del bloque (buscando el patrón 'instance-XXXX-header')
+                // Usamos un selector de atributo que busca IDs que contengan "instance" y "header"
+                var tituloBloque = contentframe.querySelector("[id^='instance-'][id$='-header']");
+                if (tituloBloque) {
+                    tituloBloque.textContent = "Mis avances";
+                }
+
+                // 2. Procesar el porcentaje y la constancia
+                var elPorcentaje = contentframe.querySelector(".progressPercentage");
+                if (elPorcentaje) {
+                    validarProgresoYConstancia(elPorcentaje, contentframe);
+                }
+
+                // 3. Eliminar bloques basura
+                idsAEliminar.forEach(selector => {
+                    var nodo = contentframe.querySelector(selector);
+                    if (nodo) nodo.remove();
+                });
+            }
+        }
+    }
+    function validarProgresoYConstancia(elemento, contentframe) {
+        var texto = elemento.textContent;
+        var porcentaje = parseInt(texto.replace(/[^0-9]+/g, ""));
+
+        if (isNaN(porcentaje)) return;
+
+        console.log("Progreso detectado: " + porcentaje + "%");
+
+        if (porcentaje >= 90) localStorage.setItem("counteva", 20);
+
+        if (porcentaje === 100) {
+            localStorage.setItem("passconstancia", 1);
+
+            var btn = document.getElementById("constancia");
+            if (btn) {
+                btn.classList.replace('btn-secondary', 'btn-success');
+                btn.disabled = false;
+                btn.href = "https://aulavirtual.unadmexico.mx/mod/customcert/view.php?id=102768&downloadown=1";
+
+                var d = new Date();
+                var nombreArchivo = `Constancia_${document.title}-${d.getDate()}-${d.getMonth() + 1}-${d.getFullYear()}`;
+                btn.setAttribute("download", nombreArchivo);
+
+                var txt = document.getElementById("text-constancia");
+                if (txt) txt.textContent = "¡Felicidades! Has terminado el curso. Ya puedes descargar tu constancia.";
+            }
+        }
+    }
+    // Función auxiliar para limpiar la lógica de progreso
+    function procesarProgreso(elemento) {
+        var texto = elemento.textContent;
+        var onlyNumbers = parseInt(texto.replace(/[^0-9]+/g, ""));
+
+        if (isNaN(onlyNumbers)) return;
+
+        console.log("Avance del curso: " + onlyNumbers + "%");
+
+        if (onlyNumbers >= 90) {
+            localStorage.setItem("counteva", 20);
+        }
+
+        if (onlyNumbers === 100) {
+            localStorage.setItem("passconstancia", 1);
+
+            var btnConstancia = document.getElementById("constancia");
+            var txtConstancia = document.getElementById("text-constancia");
+
+            if (btnConstancia) {
+                btnConstancia.classList.remove('btn-secondary');
+                btnConstancia.classList.add('btn-success');
+                btnConstancia.disabled = false; // Corregido: disabled debe ser booleano
+                btnConstancia.href = "https://aulavirtual.unadmexico.mx/mod/customcert/view.php?id=102768&downloadown=1";
+
+                // Generar fecha para el nombre del archivo
+                var d = new Date();
+                var fecha = `Constancia_${document.title}-${d.getDate()}-${d.getMonth() + 1}-${d.getFullYear()}`;
+                btnConstancia.setAttribute("download", fecha);
+            }
+
+            if (txtConstancia) {
+                txtConstancia.textContent = "¡Felicidades has terminado el curso de " + document.title + "! Da clic en descargar para obtener tu constancia.";
+            }
+        }
+    }
+
+    function ocultaE(){
+        //frame foros
+        $("#frameforos").contents().find("nav.fixed-top").remove();
+        $("#frameforos").contents().find("header#page-header").remove();
+        $("#frameforos").contents().find("div.mt-5").remove();
+        //frame conferencias
+        $("#frameconferencia").contents().find("nav.fixed-top").remove();
+        $("#frameconferencia").contents().find("header#page-header").remove();
+        $("#frameconferencia").contents().find("div.mt-5").remove();
+    }
+    function linkModalEvaluaciones(iddemodal){
+        console.log(iddemodal)
+        document.getElementById('modalEvaluaciones').querySelector("iframe").src = "/mod/questionnaire/view.php?id="+iddemodal;
+        document.getElementById('modalEvaluaciones').querySelector("iframe").onload = function (){
+            ocultaElemento();
+            $("#modalEvaluaciones").modal();
+        };
+    }
+    function showModalEvaluaciones(){
+        ocultaElemento();
+        $("#modalEvaluaciones").modal();
+    }
+
+    function mostrarContenido(idContenido) {
+        var contenido = document.getElementById(idContenido);
+        if (contenido.style.display === "block") {
+            contenido.style.display = "none";
+        } else {
+            contenido.style.display = "block";
+        }
+    }
+
+    function ocultaDiv(id) {
+        // Oculta todos los divs
+        $('.collapse').collapse('hide');
+        // Muestra el div específico
+        $(id).collapse('show');
+    }
+
+</script>
+<script src="https://aulavirtual.unadmexico.mx/mod/hvp/library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+<!-- <script type ="text/javascript" charset="utf-8" src="assets/nota/js/main.js"></script> -->
+<!-- <script src="assets/js/accesibilidad.js"></script> -->
+
+</body>
+</html>

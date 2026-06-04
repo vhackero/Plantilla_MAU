@@ -1,0 +1,146 @@
+@charset "UTF-8";
+/* CSS Document */
+@import url('https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&subset=latin-ext');
+
+/*Accesibilidad*/
+.accesibilidad {
+	width: 100%; 
+	height: 40px;
+	margin-top:25px;
+	margin-bottom:10px;
+	color:#BFBFBF;
+}
+.accesibilidad i{
+    color:#000000;
+}
+.accesibilidad ul{
+    float:right; margin:10px 10px;
+}
+.accesibilidad  li {
+    width:30px;
+	list-style-type: none;
+	float: left;
+	font-size:30px;
+	font-weight:700;
+	padding:2px 20px;
+	margin:0 auto;
+	text-decoration:none;
+}
+.accesibilidad li a:hover {
+	cursor: pointer;
+	text-decoration:none;
+}
+.navegacion_siguiente{
+    background-color: #000000;
+}
+.navegacion_siguiente > .fa{
+    color: #ffffff !important;
+}
+.navegacion_siguiente:hover {
+    color: #ffffff;
+}
+.navegacion_anterior{
+    background-color: #545454;
+}
+.navegacion_anterior > .fa{
+    color: #ffffff !important;  
+}
+.sidebar-collapse{
+    background-color: #545454 !important;
+}
+.fa{
+    color: #000000 !important;   
+}
+.glyphicon {
+    top: -7px;
+}
+
+#alto{
+    display: inline;
+}
+#bajo{
+    display: none;
+}
+div.navbar{
+    background-color: #000000;
+}
+/*Termina accesibilidad*/
+
+#sidebar-collapse{
+    background-color: #000000;
+    border-color: #3a3a3a;
+}
+.fa {
+    color: #000000;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+img{
+    filter: grayscale();
+}
+ .lista{
+           background-color: red;
+           color: white;
+           margin: 5px;
+           padding: 5px;
+       }
+.titulo{
+    color: #FFF; 
+    font-weight: 500;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    background-color: darkgray;
+    color: black;
+    border-radius: 10px;
+     
+}
+a {
+    color: #fff;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+.btn-cndh{
+    color: white; 
+    background-color: black;
+    border: solid 1px white;
+}
+.sidebar{
+    background-color: #545454;
+}
+.modal-body {
+    background-color: black;
+}
+.modal-header{
+    background-color: black;
+    color: white;
+}
+.modal-header .close{
+    color: white;
+}
+.modal-footer{
+    background-color: black;
+    color: white;
+}
+.btn-secondary {
+    color: #fff;
+    background-color: #000;
+    border-color: #fff;
+}
+a:hover{
+    color: darkgray;
+}
+.accordion>.card .card-header {
+    background-color: #121617;
+}
+.btn-link {
+    color: white;
+}
+.card-body {
+  background-color: black;
+    border: solid 1px white;
+}

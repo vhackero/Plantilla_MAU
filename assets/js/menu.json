@@ -1,0 +1,444 @@
+[{
+  "titulo": "Bienvenida",
+  "tituloLargo": "Bienvenida",
+  "padre": "Presentación",
+  "ruta": "bienvenida.html",
+  "evaluacion" : "false",
+  "progresobien" : "false",
+  "parte" : "false"
+},
+  {
+    "titulo": "Secuencia didáctica ",
+    "tituloLargo": "Secuencia didáctica ",
+    "padre": "Presentación",
+    "ruta": "apartados.html",
+    "evaluacion" : "false",
+    "progresosec" : "false",
+    "parte" : "false"
+  },
+  
+  {
+    "titulo": "Introducción a la unidad 1",
+    "tituloLargo": "Introducción a la unidad 1",
+    "padre": "Unidad 1",
+    "ruta": "U1/01_U1.html",
+    "evaluacion" : "false",
+    "progresointro" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "1.1. Aula PE2024-2026 ",
+    "tituloLargo": "1.1. Aula PE2024-2026 ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "1.1.1. Diseño pedagógico del Aula PE2024 ",
+    "tituloLargo": "1.1.1. Diseño pedagógico del Aula PE2024 ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T1.1.1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "1.1.2. Componentes del Aula PE2024",
+    "tituloLargo": "1.1.2. Componentes del Aula PE2024 ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T1.1.2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 1 ",
+    "tituloLargo": "Actividad de aprendizaje 1 ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_ADA1.html",
+    "evaluacion" : "false",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "1.2. Roles y corresponsabilidad",
+    "tituloLargo": "1.2. Roles y corresponsabilidad ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "1.2.1. Etapas de operación (apertura, interperiodo, cierre)",
+    "tituloLargo": "1.2.1. Etapas de operación (apertura, interperiodo, cierre)",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T2.1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "1.2.2. Canales y flujo de comunicación y escalación",
+    "tituloLargo": "1.2.2. Canales y flujo de comunicación y escalación",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T2.2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 2",
+    "tituloLargo": "Actividad de aprendizaje 2 ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_ADA2.html",
+    "evaluacion" : "false",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "1.3. El acompañamiento didáctico como eje de calidad (RPE y AM)",
+    "tituloLargo": "1.3. El acompañamiento didáctico como eje de calidad (RPE y AM)",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T3.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "1.3.1. Áreas de acompañamiento",
+    "tituloLargo": "1.3.1. Áreas de acompañamiento",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T3.1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "1.3.2. Instrumentos de acompañamiento",
+    "tituloLargo": "1.3.2. Instrumentos de acompañamiento",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_T3.2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 3",
+    "tituloLargo": "Actividad de aprendizaje 3 ",
+    "padre": "Unidad 1",
+    "ruta": "U1/U1_ADA3.html",
+    "evaluacion" : "false",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "Autoevaluación",
+    "tituloLargo": "Evaluación de la Unidad ",
+    "padre": "Unidad 1 ",
+    "ruta": "U1/Autoevaluacion.html",
+    "evaluacion" : "false",
+    "progresoresumen" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "evaluacion"
+  },
+
+  {
+    "titulo": "Referencias",
+    "tituloLargo": "Referencias",
+    "padre": "Unidad 1 ",
+    "ruta": "U1/referencias_U1.html",
+    "evaluacion" : "false",
+    "progresoresumen" : "false",
+    "parte" : "false"
+  },
+  
+  {
+    "titulo": "Introducción a la unidad 2",
+    "tituloLargo": "Introducción a la unidad 2 ",
+    "padre": "Unidad 2",
+    "ruta": "U2/02_U2.html",
+    "evaluacion" : "false",
+    "progresointro" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "2.1. Del programa de estudios al Aula",
+    "tituloLargo": "2.1. Del programa de estudios al Aula",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_T1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+    {
+    "titulo": "2.1.1. El Programa de estudios como fundamento del diseño didáctico",
+    "tituloLargo": "2.1.1. El Programa de estudios como fundamento del diseño didáctico",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_T1.1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 4 ",
+    "tituloLargo": "Actividad de aprendizaje 4 ",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_ADA1.html",
+    "evaluacion" : "actividad",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "2.2. Planificación didáctica del bloque (10 semanas)",
+    "tituloLargo": "2.2. Planificación didáctica del bloque (10 semanas)",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_T2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 5 ",
+    "tituloLargo": "Actividad de aprendizaje 5 ",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_ADA2.html",
+    "evaluacion" : "actividad",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "2.3. Portafolio docente",
+    "tituloLargo": "2.3. Portafolio docente",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_T3.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 6 ",
+    "tituloLargo": "Actividad de aprendizaje 6 ",
+    "padre": "Unidad 2",
+    "ruta": "U2/U2_ADA3.html",
+    "evaluacion" : "actividad",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "Autoevaluación ",
+    "tituloLargo": "Autoevaluación ",
+    "padre": "Unidad 2 ",
+    "ruta": "U2/Autoevaluacion.html",
+    "evaluacion" : "false",
+    "progresoresumen" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "evaluacion"
+  },
+  {
+    "titulo": "Referencias  ",
+    "tituloLargo": "Referencias  ",
+    "padre": "Unidad 2 ",
+    "ruta": "U2/referencias_U2.html",
+    "evaluacion" : "false",
+    "progresoresumen" : "false",
+    "parte" : "false"
+  },
+  
+  {
+    "titulo": "Intoducción a la unidad 3",
+    "tituloLargo": "Intoducción a la unidad 3",
+    "padre": "Unidad 3",
+    "ruta": "U3/03_U3.html",
+    "evaluacion" : "false",
+    "progresointro" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "3.1. Encuadre de la unidad didáctica",
+    "tituloLargo": "3.1. Encuadre de la unidad didáctica",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_T1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+ 
+  {
+    "titulo": "Actividad de aprendizaje 7",
+    "tituloLargo": "Actividad de aprendizaje 7 ",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_ADA1.html",
+    "evaluacion" : "false",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "3.2 Organización de actividades",
+    "tituloLargo": "3.2 Organización de actividades",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_T2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "3.2.1. Configuración de las semanas",
+    "tituloLargo": "3.2.1. Configuración de las semanas",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_T2.1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+    {
+    "titulo": "3.2.2. Actualización de actividades",
+    "tituloLargo": "3.2.2. Actualización de actividades",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_T2.2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 8 ",
+    "tituloLargo": "Actividad de aprendizaje 8 ",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_ADA2.html",
+    "evaluacion" : "false",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "3.3. Comunicación sincrónica y asincrónica",
+    "tituloLargo": "3.3. Comunicación sincrónica y asincrónica",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_T3.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "Actividad de aprendizaje 9 ",
+    "tituloLargo": "Actividad de aprendizaje 9 ",
+    "padre": "Unidad 3",
+    "ruta": "U3/U3_ADA3.html",
+    "evaluacion" : "false",
+    "progresoejer" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  },
+  {
+    "titulo": "Autoevaluación ",
+    "tituloLargo": "Autoevaluación ",
+    "padre": "Unidad 3 ",
+    "ruta": "U3/Autoevaluacion.html",
+    "evaluacion" : "false",
+    "progresoresumen" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "evaluacion"
+  },
+  {
+    "titulo": "Referencias ",
+    "tituloLargo": "Referencias ",
+    "padre": "Unidad 3 ",
+    "ruta": "U3/referencias_U3.html",
+    "evaluacion" : "false",
+    "progresoresumen" : "false",
+    "parte" : "false"
+  },
+   
+ {
+    "titulo": "Introducción a la unidad 4 ",
+    "tituloLargo": "Introducción a la unidad 4 ",
+    "padre": "Unidad 4",
+    "ruta": "U4/04_U4.html",
+    "evaluacion" : "false",
+    "progresointro" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "4.1. Seguimiento y en el Aula",
+    "tituloLargo": "4.1. Seguimiento y en el Aula",
+    "padre": "Unidad 4",
+    "ruta": "U4/U4_T1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+    {
+    "titulo": "4.1.1. Monitoreo de los estudiantes",
+    "tituloLargo": "4.1.1. Monitoreo de los estudiantes",
+    "padre": "Unidad 4",
+    "ruta": "U4/U4_T1.1.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "subtema"
+  },
+  {
+    "titulo": "4.2. Evaluación del aprendizaje",
+    "tituloLargo": "4.2. Evaluación del aprendizaje",
+    "padre": "Unidad 4",
+    "ruta": "U4/U4_T2.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "4.3. Reporte del calificador",
+    "tituloLargo": "4.3. Reporte del calificador",
+    "padre": "Unidad 4",
+    "ruta": "U4/U4_T3.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "tema"
+  },
+  {
+    "titulo": "Evaluación final ",
+    "tituloLargo": "Evaluación final ",
+    "padre": "Unidad 4 ",
+    "ruta": "U4/Autoevaluacion.html",
+    "evaluacion" : "false",
+    "progreso" : "false",
+    "parte" : "false",
+    "tipoRecurso" : "actividad"
+  }
+ 
+]
+
